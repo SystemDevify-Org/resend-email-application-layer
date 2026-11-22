@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "obsidian": {
+      "type": "stdio",
+      "command": "/home/mhforhad/.local/bin/mcp-obsidian",
+      "args": [],
+      "env": {
+        "OBSIDIAN_API_KEY": "${OBSIDIAN_API_KEY}",
+        "OBSIDIAN_HOST": "${OBSIDIAN_HOST}",
+        "OBSIDIAN_PORT": "${OBSIDIAN_PORT}",
+        "OBSIDIAN_PROTOCOL": "${OBSIDIAN_PROTOCOL}"
+      }
+    }
+  }
+}
